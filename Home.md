@@ -3,16 +3,24 @@ Pakistan Student Association, Karlsruhe, Germany - a community for Pakistani nat
 
 # NEWS
 ## Fridays
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
++ this text is highlighted in green
+- this text is highlighted in red
+```
 ## Others
 ***
+# Karlsruhe City
+Karlsruhe lies completely to the east of the [Rhine](https://en.wikipedia.org/wiki/Rhine), and almost completely on the [Upper Rhine Plain](https://en.wikipedia.org/wiki/Upper_Rhine_Plain). It contains the [Turmberg](https://en.wikipedia.org/wiki/Turmberg) in the east, and also lies on the borders of the [Kraichgau](https://en.wikipedia.org/wiki/Kraichgau) leading to the [Northern Black Forest](https://en.wikipedia.org/wiki/Northern_Black_Forest). The city official website [is](https://www.karlsruhe.de).
 
 # Universities
 Karlsruhe is home to several universities and educational institutions, including:
-* Karlsruhe Institute of Technology (KIT)
-* Karlsruhe University of Applied Sciences
-* Hochschule für Musik Karlsruhe (University of Music Karlsruhe)
-* Karlshochschule International University
-* Staatliche Hochschule für Gestaltung Karlsruhe (Karlsruhe University of Arts and Design)
+* [Karlsruhe Institute of Technology (KIT)](https://www.kit.edu/english/)
+* [Hochschule Karlsruhe (Karlsruhe University of Applied Sciences)](https://www.h-ka.de)
+* [Hochschule für Musik Karlsruhe (University of Music Karlsruhe)](https://www.hfm-karlsruhe.de)
+* [Karlshochschule International University](https://karlshochschule.de/en/)
+* [Staatliche Hochschule für Gestaltung Karlsruhe (Karlsruhe University of Arts and Design)](https://hfg-karlsruhe.de)
 
 # Important Links
 * [Students](Students)
