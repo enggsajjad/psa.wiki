@@ -7,7 +7,7 @@ Pakistan Student Association, Karlsruhe, Germany - a community for Pakistani nat
 ***
 
 # Universities
-* Karlsruhe is home to several universities and educational institutions, including:
+Karlsruhe is home to several universities and educational institutions, including:
 * Karlsruhe Institute of Technology (KIT)
 * Karlsruhe University of Applied Sciences
 * Hochschule für Musik Karlsruhe (University of Music Karlsruhe)
@@ -15,12 +15,12 @@ Pakistan Student Association, Karlsruhe, Germany - a community for Pakistani nat
 * Staatliche Hochschule für Gestaltung Karlsruhe (Karlsruhe University of Arts and Design)
 
 # Important Links
-* Students
-* PhD/Researchers
-* Accomodations
-* Jobs
-* Mosques
-* Asian Stores
-* Tickets
-* Visa
-* First Time to Karlsruhe
+* [Students](Students)
+* [PhD/Researchers](PhD)
+* [Accomodations](Accomodation)
+* [Jobs](Jobs)
+* [Mosques](Mosques)
+* [Asian Stores](Asian Stores)
+* [Tickets](Tickets)
+* [Visa](Visa)
+* [First Time to Karlsruhe](First Time to Karlsruhe)
