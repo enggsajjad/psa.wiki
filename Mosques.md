@@ -1,7 +1,52 @@
 This page describes matters related to mosques and prayers.
 
 # Different Mosques
+## Deutschsprachiger Muslimkreis Karlsruhe e.V.
+    Kaiserallee 111A,
+    76185 Karlsruhe,
+    Tel: 0721 22307
+    https://www.dmk-karlsruhe.de
 
-# KIT
+## Bosniakisch-Deutsche Gemeinde Karlsruhe e.V.
+    Pfalzbahnstraße 4,
+    76187 Karlsruhe,
+    Tel: 0721 966 45 24,
+    https://www.dzemat-karlsruhe.de
+
+##  Durlach Fatih Camii e.V., DITIB
+    Dieselstr. 10
+    76227 Karlsruhe
+    Tel: 0721 40 44 09 
+    https://www.facebook.com/groups/fatih.camii.durlach/
+
+## Islamische Union e.V., Hagia Sophia Moschee
+    Hirschstr. 25 a
+    76133 Karlsruhe
+    Tel: 0721 27 712
+    https://www.ditib.de
+
+## Türkisches-Islamischer Kulturverein e.V., DITIB Zentralmoschee
+     Käppelestr. 3,
+     76131 Karlsruhe,
+     Tel: 0721 62 36 901,
+    https://ditib-karlsruhe.de
+
+## Verein für Dialog und Völkerverständigung e.V. - Annur Moschee
+    Pfannkuchstr. 7,
+    76185 Karlsruhe,
+    Tel: 0721 67 86 85,
+    https://www.annur.de/wp/de/home-page/
+
+## Assunna Moschee
+    Kaiserstraße 123,
+    76133 Karlsruhe
+    Tel: 012 345 678
+    https://assunna-moschee.de
+
+***
+
+# KIT Prayers
 ## Friday Prayer
+Usually in the AKK Hall:  [Location](https://goo.gl/maps/28XSfWtW6LFVDUWF7)
 ## Prayer Room
+Usually in the KIT Central library 
