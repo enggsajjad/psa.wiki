@@ -31,4 +31,4 @@ Karlsruhe is home to several universities and educational institutions, includin
 * [Food](Food)
 * [Tickets](Tickets)
 * [Visa](Visa)
-* [First Time to Karlsruhe](First_Time_to_Karlsruhe)
+* [First Time to Karlsruhe](First-Time-to-Karlsruhe)
