@@ -20,7 +20,7 @@ Karlsruhe is home to several universities and educational institutions, includin
 * [Accomodations](Accomodation)
 * [Jobs](Jobs)
 * [Mosques](Mosques)
-* [Asian Stores](Asian_Stores)
+* [Food](Food)
 * [Tickets](Tickets)
 * [Visa](Visa)
 * [First Time to Karlsruhe](First_Time_to_Karlsruhe)
