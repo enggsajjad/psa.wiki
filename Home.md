@@ -17,6 +17,7 @@ Pakistan Student Association, Karlsruhe, Germany - a community for Pakistani nat
 # Important Links
 * Students
 * PhD/Researchers
+* Accomodations
 * Jobs
 * Mosques
 * Asian Stores
