@@ -48,6 +48,7 @@ Karlsruhe is home to several universities and educational institutions, includin
 * [German Language](German-Language)
 * [Events](Events)
 * [Driving License](Driving-License)
+* [Games/Sport](Sport)
 
 **Jobs**
 
@@ -64,3 +65,11 @@ Karlsruhe is home to several universities and educational institutions, includin
 * [Permanent Resident](Permanent-Resident)
 * [German Nationality](German-Nationality)
 * [Blue Card](Blue-Card)
+
+**Pakistan Embassy/NADRA/Passport**
+
+***
+
+* [Pakistan Embassy](Pakistan-Embassy)
+
+* [NADRA](NADRA)
