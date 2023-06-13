@@ -24,26 +24,41 @@ Karlsruhe is home to several universities and educational institutions, includin
 
 # Important Links
 **Education**
+
+***
+
 * [Students](Students)
 * [PhD/Researchers](PhD)
 * [Student Jobs](Student-Jobs)
 
 **Living in Karlsruhe**
+
+***
+
 * [First Time to Karlsruhe](First-Time-to-Karlsruhe)
 * [Accomodations](Accomodation)
 * [Tickets](Tickets)
 
 **Misc.**
+
+***
+
 * [Food](Food)
 * [Mosques](Mosques)
 * [German Language](German-Language)
 * [Events](Events)
 
 **Jobs**
+
+***
+
 * [Jobs](Jobs)
 * [Tax Declaration](Tax-Declaration)
 
 **Visa/PR/Nationality**
+
+***
+
 * [Visa](Visa)
 * [Permanent Resident](Permanent-Resident)
 * [German Nationality](German-Nationality)
