@@ -44,19 +44,29 @@ Within the first few days of your arrival in Germany, you should register yourse
 authorities. For this, you will need your passport and may also need to show proof of accommodation 
 (rental contract). This step is called Anmeldung and you will be issued a document called the 
 Meldebescheinigung. Whenever you change your address in Germany, you have to repeat this 
-procedure. This document is very important and is needed for everything else. 
+procedure. This document is very important and is needed for everything else. Further information at [Bürgerservice Karlsruhe](https://web1.karlsruhe.de/service/Buergerdienste/leistung.php?id=6002495#:~:text=Füllen%20Sie%20bitte%20den%20Meldeschein,guter%20Qualität%20sowie%20die%20Wohnungsgeberbestätigung.)
 
 # University Admision
 If you have already paid your semester fees/semester contribution, you can go to the Enrollment 
 (Immatrikulation) Office of your university; if not, then pay your fees first. There you need to show 
 proof of insurance and your original documents. You will then be issued enrollment documents. These 
 are required for example, by Studentenwerk after each semester and may also be required for 
-issuance of a semester ticket (for transportation).
+issuance of a semester ticket (for transportation). 
+1. Important links for KIT
+* [Welcome to the International Students Office of KIT!](https://www.intl.kit.edu/istudies/)
+* [Applying for a place in a bachelor’s program](https://www.intl.kit.edu/istudies/3167.php)
+* [Application for a Master's degree course](https://www.intl.kit.edu/istudies/9074.php)
+* [Enrollment for PhD students](https://www.intl.kit.edu/istudies/18825.php)
+* [Degree Seeking](https://www.intl.kit.edu/istudies/12643.php)
 
 # Health Insurances
 Health insurance is a requirement for enrollment. For this, you will need Anmeldung, university 
 admission letter and bank details. They will issue you a letter at the same time which can be used for 
 enrollment. The insurance card will follow within a couple of weeks via post.
+Few health insurance companies:
+* TK
+* AOK
+* Mawista
 
 # Bank Accounts
 Next, find a Deutsche Bank branch near your accommodation or university. Deutsche Bank is the 
@@ -65,17 +75,26 @@ difficult. To activate your account, you will need your passport and Anmeldung/M
 You can withdraw cash from your account at the bank but for using ATM, you have to wait till you 
 receive your EC Card by post and its PIN. PIN for online banking and a TAN list for online transactions 
 will also be sent to your postal address within the next few weeks. 
+Some online banks:
+* Comdirect: https://www.comdirect.de
+* Revolut: https://www.revolut.com
+* Wise: https://wise.com
 
 # Applying for a Residence Permit 
 The student visa issued from Pakistan is for 90 days and it is recommended to apply for a residence 
 permit (Aufenthaltstitel) as soon as you can. For this, you will need enrollment, bank statement, health 
 insurance, Anmeldung, photo etc. Residence permit is also required for any work you might want to 
-do. 
+do. The details can be looked at [Ausländerbehörde](https://web1.karlsruhe.de/service/Buergerdienste/organisation.php?id=6028411)
+
 Important Notes: All offices are closed on weekends (Sat and Sun). Stores and shops are open till 
 8:00 pm only (except some near central station) and mostly everything is closed on Sunday. So if you 
 are arriving on a weekend and don’t have any contacts, take care about shopping limitations. It is 
 good to bring some passport photos with you from Pakistan for the above procedures but even if your 
 forgot them, you can get new ones using Fotoautomats at some train stations etc.
+
+Further details:
+* [Residency permit](https://www.intl.kit.edu/istudies/3371.php)
+* [Residence in Germany](https://www.intl.kit.edu/istudies/12699.php)
 
 # Adjusting to New Environment 
 Now you have taken care of all important things. The first few days are usually quite hectic; running 
@@ -83,11 +102,18 @@ around the city for taking care of the above mentioned steps. After completing t
 little and observe your environment better, make some new friends and get used to your university and 
 surrounding areas. If you made it so far, it’s quite certain you can deal with all this too and then get 
 started with your new study life.
+* [International Buddy Program](https://www.intl.kit.edu/istudies/10402.php)
  
 # International Office and Student Groups 
 All universities have a student office or international office to help out students. If you have any 
 problems regarding the above procedures or other matters, contact them. Some student groups also 
 arrange for groups to do the above activities guided by a tutor. Make yourself aware of these 
 possibilities and benefit yourself from them. 
+* [Welcome to the International Students Office of KIT!](https://www.intl.kit.edu/istudies/)
 
-_This guide has been written keeping in view new Pakistani students in Germany. The information contained in the document is based on the personal experiences and observations of the author. It may not apply exactly to your case and is subject to change. It is the responsibility of the student to check recent information and act accordingly. _
+***
+
+***
+
+_This guide has been written keeping in view new Pakistani students in Germany. The information contained in the document is based on the personal experiences and observations of the author. It may not apply exactly to your case and is subject to change. It is the responsibility of the student to check recent information and act accordingly._
+***
