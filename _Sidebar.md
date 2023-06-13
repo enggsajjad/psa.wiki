@@ -36,6 +36,8 @@
 
 [Games/Sport](Sport)
 
+[Translation](Translation)
+
 **Jobs**
 
 ***
