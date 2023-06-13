@@ -4,7 +4,7 @@ Pakistan Student Association, Karlsruhe, Germany - is a self-administered commun
 # NEWS
 ## Fridays
 ```diff
-+ this text is highlighted in green
++ Eid-ul-Uzha will be celerbrated on 28th-June (Source; annur.de)
 - this text is highlighted in red
 + this text is highlighted in green
 - this text is highlighted in red
