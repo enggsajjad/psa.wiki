@@ -47,6 +47,7 @@ Karlsruhe is home to several universities and educational institutions, includin
 * [Mosques](Mosques)
 * [German Language](German-Language)
 * [Events](Events)
+* [Driving License](Driving-License)
 
 **Jobs**
 
