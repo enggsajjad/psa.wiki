@@ -1,6 +1,6 @@
 This pages describes different ways to get accomodations for vaious categories.
-* [Non-Phd Students](#Non--Phd-Students)
-* [PhD Students](2.-PhD-Students)
+* [Non-Phd Students](#Non-Phd-Students)
+* [PhD Students](#PhD-Students)
 * [Job Holders](#3.-Job-Holders)
 * [Living Expenses](#4.-Living-Expenses)
 * [Subleasing your room](#5.-Subleasing-your-room)
@@ -16,7 +16,7 @@ This pages describes different ways to get accomodations for vaious categories.
 2. Give them a list of your priority locations
 3.
 
-# 2. PhD Students
+# PhD Students
 **Options**
 1. [FAMILIENHEIM](https://familienheim-karlsruhe.de): a private student dormitory
 2.
