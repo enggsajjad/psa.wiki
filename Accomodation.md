@@ -1,9 +1,9 @@
 This pages describes different ways to get accomodations for vaious categories.
-* [Non-Phd Students](Non-Phd-Students)
-* [PhD Students](PhD-Students)
-* [Job Holders](#Job-Holders)
-* [Living Expenses](Living-Expenses)
-* [Subleasing your room](Subleasing-your-room)
+* [Non-Phd Students](1.-Non-Phd-Students)
+* [PhD Students](2.-PhD-Students)
+* [Job Holders](#3.-Job-Holders)
+* [Living Expenses](#4.-Living-Expenses)
+* [Subleasing your room](#5.-Subleasing-your-room)
 
 # 1. Non-PhD Students
 **Options**
