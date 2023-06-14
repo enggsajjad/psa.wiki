@@ -1,11 +1,11 @@
 This pages describes different ways to get accomodations for vaious categories.
 * [Non-Phd Students](#Non-Phd-Students)
 * [PhD Students](#PhD-Students)
-* [Job Holders](#3.-Job-Holders)
+* [Job Holders](#-3.-Job-Holders)
 * [Living Expenses](#4.-Living-Expenses)
 * [Subleasing your room](#5.-Subleasing-your-room)
 
-# Non-PhD Students
+# Non PhD Students
 **Options**
 1. [STUDIERENDENWERK](https://www.sw-ka.de/en/): optimial, and variety of rooms in terms of location, price and infrastructure.
 2. [HaDiKo](https://www.hadiko.de): self-administered student dormitory, offers short and long term rooms with variety of options
