@@ -18,7 +18,10 @@ Karlsruhe lies completely to the east of the [Rhine](https://en.wikipedia.org/wi
 
 # Universities
 Karlsruhe is home to several universities and educational institutions, including:
-* [Karlsruhe Institute of Technology (KIT)](https://www.kit.edu/english/)
+* [Karlsruhe Institute of Technology (KIT)](https://www.kit.edu/english/):
+1. The Karlsruhe Institute of Technology is distributed over North, East, West, South and several [locations](https://www.kit.edu/kit/english/directions.php). While the campus north is situated in the administrative district of Karlsruhe near Eggenstein-Leopoldshafen, the campus south is about 10 km away in the heart of the city of Karlsruhe. Moreover, there are further locations in the city of Karlsruhe, as well as in the city of Dresden, Garmisch-Partenkirchen and Ulm.
+2. KIT buildings are usually marked with building number like 10.20 as seen in the [Campus Maps](https://www.kit.edu/kit/english/maps-download.php).
+3. You can easily travel within different campus via bikes, KIT-shuttle or trams i.e., [Karlsruher Verkehrsverbund](https://www.kvv.de) (KVV).
 * [Hochschule Karlsruhe (Karlsruhe University of Applied Sciences)](https://www.h-ka.de)
 * [Hochschule für Musik Karlsruhe (University of Music Karlsruhe)](https://www.hfm-karlsruhe.de)
 * [Karlshochschule International University](https://karlshochschule.de/en/)
