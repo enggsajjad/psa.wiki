@@ -1,4 +1,9 @@
-This pages describes different ways to get accomodations for:
+This pages describes different ways to get accomodations for vaious categories.
+* [Non-Phd Students](Non-Phd-Students)
+* [PhD Students](PhD-Students)
+* [Job Holders](Job-Holders)
+* [Living Expenses](Living-Expenses)
+* [Subleasing your room](Subleasing-your-room)
 
 # 1. Non-PhD Students
 **Options**
@@ -36,4 +41,7 @@ This pages describes different ways to get accomodations for:
 * Addvertising through News-papers
 * Getting in touch with PSA community
 
-## Subleasing your room
+# 4. Living Expenses
+Monthly expenses vary from city to city. Large cities like Frankfurt, Düsseldorf, Berlin, Hamburg, Munich etc are more expensive than smaller cities. Although Karlsruhe is not the most expensive city in Germany, the costs of living are relatively high. Of course, this depends on individual rent costs and life style. The major expense is of accommodation. In big cities, the cost for a room starts generally above ~250 €. The other major expense is health insurance which costs about ~85 € a month. Transport is expensive in bigger cities (about 40 € – 50 €) whereas in smaller cities, it might be included in the fees and does not cost anything extra. Food and other items cost less than a ~100 €. To sum it up, monthly expenses may range from 350 € – 400 € for smaller cities and 400 € – 500 € for larger cities. We would like to mention that this is an estimate and the actual expenses might be less or higher according to your living style but some expenses are fixed and you cannot cut down on those.
+
+# 5. Subleasing your room
