@@ -39,5 +39,9 @@ If you wear prescription glasses, bring two pairs with you with the latest presc
 
 If possible, get your medical and dental checkups done in Pakistan unless there is a certain reason not to.
 
-
-
+## Proof of sufficient financial means
+* Blocked account with a German bank in Germany, amounting to at least 11,208€ From 1 January 2023, marked with a special condition that only a limited € will be available every month.
+* formal obligation (declaration of liability) according to §§ 66-68 of the German Resident's Act.
+* German or foreign official scholarship
+### Block Accounts (Sperr Konto in German)
+All foreign students from non-EU countries (eg Pakistan, China, Cameroon, etc.) have to pay for studying in Germany for their own livelihoods. Für die Einreise nach Deutschland benötigen die Studenten zusätzlich ein gültiges Visum. For entry into Germany, the students also need a valid visa. Dieses erhalten sie nur, nachdem sie eine bestimmte Geldsumme auf einem deutschen Konto (zB bei der Deutschen Bank) eingezahlt und zu Gunsten der Bundesrepublik Deutschland gesperrt haben. They can get this only after they have paid a certain sum of money on a German bank account (eg at the Deutsche Bank) and blocked in favor of the Federal Republic of German
