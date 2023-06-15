@@ -27,7 +27,7 @@ Unicum | [www.unicum.de/beruf/praktikum/](http://www.unicum.de/beruf/praktikum/)
 In German, it is called Sozialversicherungsnummer (Social Security Number: SSN) und Steuernummer (TIN).
 Social security card: If you want to work in Germany, you need a social security card with a social security number.
 
-Your health insurance company, the BfA (Federal Employment Agency) or your employer will register you with the German Pension Insurance. You will then receive your insurance number. Please inform the responsible persons if you already have a German insurance number.
+Your health insurance company, the BfA (Bundesagentur für Arbeit/Federal Employment Agency) or your employer will register you with the German Pension Insurance. You will then receive your insurance number. Please inform the responsible persons if you already have a German insurance number.
 
 TIN: You will also need a tax number. After you have registered, the Citizens' Advice Office will automatically transmit this data to the tax office. You will then receive your tax number from the tax office by post.
 
