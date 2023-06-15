@@ -67,3 +67,9 @@
 [Pakistan Embassy](Pakistan-Embassy)
 
 [NADRA](NADRA)
+
+***
+
+[FAQs](FAQs)
+
+[Contact](Contact)
