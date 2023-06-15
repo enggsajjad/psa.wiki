@@ -22,3 +22,14 @@ Unicum | [www.unicum.de/beruf/praktikum/](http://www.unicum.de/beruf/praktikum/)
 # Can I apply from Pakistan?
 
 # What if I lost my Job?
+
+# Social Security Number and Tax Tumber
+In German, it is called Sozialversicherungsnummer (Social Security Number: SSN) und Steuernummer (TIN).
+Social security card: If you want to work in Germany, you need a social security card with a social security number.
+
+Your health insurance company, the BfA (Federal Employment Agency) or your employer will register you with the German Pension Insurance. You will then receive your insurance number. Please inform the responsible persons if you already have a German insurance number.
+
+TIN: You will also need a tax number. After you have registered, the Citizens' Advice Office will automatically transmit this data to the tax office. You will then receive your tax number from the tax office by post.
+
+* If by chance you missed your Tax number, you can get it from [Finanzamt](https://finanzamt-bw.fv-bwl.de/fa_karlsruhestadt)
+* If you have queries regarding SSN, you can reachout to [Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Sozialversicherungsausweis/Sozialversicherungsausweis.html)
