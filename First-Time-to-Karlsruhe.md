@@ -40,11 +40,26 @@ For further details, have a look at [Accommodation](Accommodation).
 
 
 # City Registerations
-Within the first few days of your arrival in Germany, you should register yourself at the local city 
-authorities. For this, you will need your passport and may also need to show proof of accommodation 
-(rental contract). This step is called Anmeldung and you will be issued a document called the 
-Meldebescheinigung. Whenever you change your address in Germany, you have to repeat this 
-procedure. This document is very important and is needed for everything else. Further information at [Bürgerservice Karlsruhe](https://web1.karlsruhe.de/service/Buergerdienste/leistung.php?id=6002495#:~:text=Füllen%20Sie%20bitte%20den%20Meldeschein,guter%20Qualität%20sowie%20die%20Wohnungsgeberbestätigung.)
+This step is called Anmeldung and you will be issued a document called the 
+Meldebescheinigung. 
+
+**Duty to register**: In Germany, you are required by law to register your address or any change in your address to the authorities in your town/city of residence. This is important: you may have to pay a fine if you do not do this in time.
+
+**What document should I take with me when I register?**
+
+* Passport or identity card
+* Foreign passport (if available)
+* Electronic residence permit (if available)
+* Confirmation from your landlord (e.g. rental contract)
+
+Important: When you register, you will receive a Meldebescheinigung (confirmation of registration). Please keep this document in a safe place.
+
+**Registration**: In Germany, when you move into a new house or apartment, you must register with the local authority within two weeks. You can do this at any Bürgerbüro (citizens’ office) in the city of Karlsruhe. Click this link to find the addresses of all citizens’ offices in Karlsruhe: [https://www.karlsruhe.de/stadt-rathaus/service-buergerinformation/buergerdienste](https://www.karlsruhe.de/b4/buergerdienste/persoenlicher_service)
+
+**Changing address**: Even if you move into a new house or apartment in the same city, you must also register your change of address with the local authority within two weeks.
+
+**Make an appointment:** It is often a good idea to make an appointment at your local citizens’ office before going. You can do this either by telephone – dial 115 (telephone service centre for the city and district of Karlsruhe) – or online at https://www.karlsruhe.de/stadt-rathaus/service-buergerinformation/terminvereinbarung
+ Further information at [Bürgerservice Karlsruhe](https://web1.karlsruhe.de/service/Buergerdienste/leistung.php?id=6002495#:~:text=Füllen%20Sie%20bitte%20den%20Meldeschein,guter%20Qualität%20sowie%20die%20Wohnungsgeberbestätigung.).
 
 # University Admision
 If you have already paid your semester fees/semester contribution, you can go to the Enrollment 
@@ -140,11 +155,20 @@ permit (Aufenthaltstitel) as soon as you can. For this, you will need enrollment
 insurance, Anmeldung, photo etc. Residence permit is also required for any work you might want to 
 do. The details can be looked at [Ausländerbehörde](https://web1.karlsruhe.de/service/Buergerdienste/organisation.php?id=6028411)
 
-Important Notes: All offices are closed on weekends (Sat and Sun). Stores and shops are open till 
-8:00 pm only (except some near central station) and mostly everything is closed on Sunday. So if you 
-are arriving on a weekend and don’t have any contacts, take care about shopping limitations. It is 
-good to bring some passport photos with you from Pakistan for the above procedures but even if your 
-forgot them, you can get new ones using Fotoautomats at some train stations etc.
+## Aliens Registration Office (Ausländerbehörde)
+**Where do you have to register if you are not from an EU country?** If you are a citizen of a country outside the EU and are entering Germany to live here permanently, you must register with the local Ausländerbehörde (Foreign’s Registration Office). They will issue you with an Aufenthaltstitel (residence permit).
+
+Please make an appointment in advance either by phone – Tel. 115 – or online at https://tempus-termine.com/termine/index.php?anlagennr=29&anwendung=1&infotext=bb
+
+* Where? 
+
+Ausländerbehörde, Stadt Karlsruhe, Ordnungs- und Bürgeramt, Kaiserallee 8, 76124 Karlsruhe
+* What do I take with me?
+
+Enrollment, Bank statement, Health insurance, photo, Identity card or passport Confirmation of registration from the Bürgerbüro (Anmeldung)
+* What do I receive?
+
+Approval for Residence permit, residence permit for specific purposes or other certificates. The Card will be posted later and you have to pick it up taking another appointment
 
 Further details:
 * [Residency permit](https://www.intl.kit.edu/istudies/3371.php)
@@ -171,3 +195,4 @@ possibilities and benefit yourself from them.
 
 _This guide has been written keeping in view new Pakistani students in Germany. The information contained in the document is based on the personal experiences and observations of the author. It may not apply exactly to your case and is subject to change. It is the responsibility of the student to check recent information and act accordingly._
 ***
+
