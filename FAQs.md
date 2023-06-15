@@ -1,0 +1,10 @@
+# Blocked Account Frequently Asked Questions
+
+* What is Blocked Account (Sperrkonto in German Language)?
+> If you think that you can afford to finance your studies, than a Blocked Account or known in German as Sperrkonto is required.It is required to have a minimum of 8040 Euros in your blocked account in one of the German banks and the maximum that you can withdraw is 670 Euro per month. (for more information about the exact amount – go to the Embassies websites). It is required to make this change so you will not be facing any problem in the future.
+* Best time to apply for a Blocked account?
+> So you are wondering when it is the best time to apply for a blocked account? Go apply before going to embassy, even better if you apply before taking the appointment as it is a prerequisite for Visa.
+* is it required to have a confirmed admission letter for Blocked account?
+> No. Confirmed admission letter is not required for blocked account. You can open a Blocked account before getting the admission letter.
+* Is this money sufficient for entire duration of study?
+> Eventhough it would be better if it was, the answer is No. When you arrive you need to pay your tuition fees, semester fees, and enrolling fees for enrollment at University (Including living cost, rent, and registration). If you do not have an exemption from tuition fees than the upper note is especially for you.Semester and Registration fees (Tuition fees) can go up to 700 €, this sum is higher than your monthly limit of withdraw in your blocked account. Based on that, if you do not have enough money with you, than you will not be able to pay your tuition and semester fees.Note: Be sure to get enough money so you would be able to pay your tuition fees and other costs. Or better, put a higher amount of money than required in your blocked account so you can withdraw a higher amount.Semester fees and some other costs should be paid on every new semester, so keep in mind that you should have enough money on your account to cover these expenses.
