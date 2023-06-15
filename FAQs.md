@@ -106,3 +106,36 @@ Holders of valid Schengen visas (text on the visa reads "valid for Schengen stat
 * How long can I stay with my visitor/tourist/business visa in Germany and the Schengen states?
 > The visa sticker itself stipulates how many days in the given period you can stay in Germany and the other Schengen States. The maximum, should your visa stipulate this, is 90 days (within half a year). The visa sticker also stipulates how many times you are allowed to enter the Schengen area (1, 2 or multiple).
 Once you have used the full 90 days per half year you have to wait at least three months (calculated from the day on which you left Germany or another Schengen State at your last time) before travelling to Germany or another Schengen state again.
+
+# Blue Card  Frequently Asked Questions
+* Who is eligible for a Blue Card?
+> A foreign national is eligible for a Blue Card EU (residence permit according to § 19a AufenthG n.F.) if he/she holds a German university degree, a foreign but recognized university diploma or a foreign degree comparable to a German degree.
+
+In contrast to the US Greencard, the Blue Card is only granted for a specific job, which generates an annual gross pay of 44 800€, or 34 944€ in case of so-called shortage occupations (scientists, mathematicians, engineers, doctors, and IT specialists).
+
+* How long is the Blue Card valid?
+> The Blue Card EU is limited to a maximum period of four years. If the employment relationship lasts less than four years, the Blue Card is granted for the duration of the employment contract plus another additional three months.
+
+Will a priority check take place? Will members of the German labor market receive privileged treatment? Will the working conditions be checked?
+
+A priority check as well as an inspection of the working conditions will be waived if the income requirement of 44 800€ is met.
+
+For graduates of national universities working in so-called shortage occupations, a priority check and the inspection of working conditions will also be waived.
+
+For graduates of foreign universities, the priority check will be foregone if a job offer for a shortage occupation exists. An inspection of working conditions, however, will take place.
+* Can family members of Blue Card holders enter Germany at the same time?
+> Yes. Family members may accompany the Blue Card holder and will receive residence permits in Germany as well.
+* Can family members of Blue Card holders work freely within Germany?
+> Family members of Blue Card holders may immediately work without restrictions.
+* Is it necessary for spouses to have knowledge of the German language prior to the arrival?
+> Spousal reunification may not be made conditional on integration efforts which may or may not have taken place prior to the arrival. Proof of basic German language skills is not required.
+* When can Blue card holders receive permanent residency?
+> Blue card holders can receive permanent residency after 33 months; if German language skills according to level B1 can be proven, this period is shortened to 21 months.
+* Can the Blue Card become invalid after an extended stay outside the EU?
+> Blue Card EU holders may stay outside the EU for up to twelve months without the residence permit becoming invalid.
+* Can Blue Card holders move to another EU country?
+> Highly qualified persons holding a Blue Card may move to another EU country after a period of 18 months has passed.
+* Will stays in other EU countries with the Blue Card be counted towards the right of permanent residence?
+> Stays in different member states of the EU may be cumulated towards the obtainment of the right of permanent residence.
+* Do visa procedures become necessary in case of migration within the EU?
+> An application may be filed by the majority of applicants within the country. The application must be filed within a month upon arrival in Germany.
