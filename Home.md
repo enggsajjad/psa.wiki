@@ -80,3 +80,9 @@ Karlsruhe is home to several universities and educational institutions, includin
 * [Pakistan Embassy](Pakistan-Embassy)
 
 * [NADRA](NADRA)
+
+***
+
+* [FAQs](FAQs)
+
+* [Contact](Contact)
