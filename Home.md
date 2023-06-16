@@ -7,7 +7,7 @@ Pakistan Student Association, Karlsruhe, Germany - is a self-administered commun
 ## Fridays
 ```diff
 + Eid-ul-Uzha will be celerbrated on 28th-June (Source; annur.de)
-- this text is highlighted in red
+- There will be no Friday prayer next week (23.06.2023) due to the KIT Summer Festival.
 + this text is highlighted in green
 - this text is highlighted in red
 ```
