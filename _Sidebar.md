@@ -42,6 +42,8 @@
 
 [Translation](Translation)
 
+[Umrah Guide](Umrah-Guide)
+
 **Jobs**
 
 ***
