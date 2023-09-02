@@ -48,6 +48,20 @@ Here are the recommended doctors:
 
   Language: English/German
 
+
+## Eye
+* Augenarztpraxis Sami Saleh (Augenarztpraxis und Laserzentrum Karlsruhe Sami Saleh F.E.B.O.)
+
+  Address: Kaiserstraße 215, 76133 Karlsruhe
+
+  Phone: 0721 28844
+  
+  Appoinment/Timings: https://www.augenarzt-karlsruhe.com
+
+  Appoinment: Required
+
+  Language: English/German
+
 ## Neuro
 * Dr. med. Thies Lindenlaub
 
