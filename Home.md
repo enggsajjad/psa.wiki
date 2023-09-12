@@ -5,6 +5,7 @@ Pakistan Student Association, Karlsruhe, Germany - is a self-administered commun
 
 FB: https://www.facebook.com/groups/1402984833300904
 
+
 # NEWS
 ## Fridays
 ```diff
