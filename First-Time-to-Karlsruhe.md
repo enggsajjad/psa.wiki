@@ -41,7 +41,7 @@ For further details, have a look at [Accommodation](Accommodation).
 
 # City Registerations
 This step is called Anmeldung and you will be issued a document called the 
-Meldebescheinigung. 
+Meldebescheinigung. **If you move to another apartment, you must register at your new residence within two weeks.**
 
 **Duty to register**: In Germany, you are required by law to register your address or any change in your address to the authorities in your town/city of residence. This is important: you may have to pay a fine if you do not do this in time.
 
