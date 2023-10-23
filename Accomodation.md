@@ -11,6 +11,7 @@ This pages describes different ways to get accomodations for vaious categories.
 * If you are planing to live in Student hostel then you have to submit an application, in your application you can mention the detail where you want to live in Karlsruhe. Following your application, the Studentenwerk informs you whether they can offer you a room from the start date your request or whether you are on the waiting list. Please note that, in case the Studentenwerk is able to offer a room for you, you are expected to accept the offer unless you want to look for an accommodation on the private hostel/housing. You do not receive an alternative room offer from the Studentenwerk if you reject the first room offer.
 2. [HaDiKo](https://www.hadiko.de): self-administered student dormitory, offers short and long term rooms with variety of options
 3. [Familienheim](https://familienheim-karlsruhe.de): a private student dormitory
+4. [INSTERBURG](https://www.insterburg.org): a private student dormitory
 
 **Tips**
 1. Apply as soon as possible
