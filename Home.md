@@ -1,8 +1,9 @@
 # Pakistan Student Association (PSA), Karlsruhe, Germany
-![PSA-KA Logo](https://github.com/enggsajjad/psa/blob/main/src/pics/PSA-Logo-Tiny.jpg)
+![PSA-KA Logo](https://github.com/enggsajjad/psa/blob/main/src/pics/PSA-Logo-Tiny1.jpg )
 
 # PSA Representatives 2023-24
 ![PSA-KA Logo](https://github.com/enggsajjad/psa/blob/main/src/pics/PSARep2023-24.jpg)
+[Details....](PSA-Representatives)
 
 Pakistan Student Association, Karlsruhe, Germany - is a self-administered community for Pakistani nationals to connect, network, and collaborate on academic and non-academic projects. Open to all Pakistani nationals in Karlsruhe, as well as individuals interested in Pakistani culture and academia. We share information on events, job opportunities, scholarships, and encourage members to share their research and experiences. Join us to build a strong and supportive community.
 
