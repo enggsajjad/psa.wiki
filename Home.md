@@ -1,5 +1,5 @@
 # Pakistan Student Association (PSA), Karlsruhe, Germany
-![PSA-KA Logo](https://github.com/enggsajjad/psa/blob/main/src/pics/PSA-Logo-Big.jpg)
+![PSA-KA Logo](https://github.com/enggsajjad/psa/blob/main/src/pics/PSA-Logo-Big.jpg | height=50)
 
 # PSA Representatives 2023-24
 ![PSA-KA Logo](https://github.com/enggsajjad/psa/blob/main/src/pics/PSARep2023-24.jpg)
