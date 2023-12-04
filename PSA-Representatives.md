@@ -19,4 +19,7 @@ Sr | Name | Designation | University
 </body>
 </html>
 
+# Team
+![PSA-KA Logo](https://github.com/enggsajjad/psa/blob/main/src/pics/PSARep2023-24.jpg)
+
 
