@@ -1,6 +1,6 @@
 [Home](Home)
 
-[PSA Representatives](PSA‐Representatives)
+[PSA Representatives](PSA-Representatives)
 
 **Education**
 
