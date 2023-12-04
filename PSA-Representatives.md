@@ -14,7 +14,7 @@ Sr | Name | Designation | University
 5.| Tajdar Haider| Ansprechpartner-Hochschule| HsKA-Sensor Systems-Master
 6.| Amna Imran| Social Media Manager| KIT-ETIT-Master
 
-Sr | Name | Designation | University
+
 
 </body>
 </html>
