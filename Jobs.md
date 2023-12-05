@@ -33,6 +33,9 @@ TIN: You will also need a tax number. After you have registered, the Citizens' A
 
 * If by chance you missed your Tax number, you can get it from [Finanzamt](https://finanzamt-bw.fv-bwl.de/fa_karlsruhestadt)
 * If you have queries regarding SSN, you can reachout to [Deutsche Rentenversicherung](https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Sozialversicherungsausweis/Sozialversicherungsausweis.html)
+* Usually, for Public Insured Persons its already come with the insurance.
+* For Private insured persons, it has to be provided by the first employer. But if your very first employer is insisting to bring this SSN, you can try registering with jobvelly or similiar app to just get SSN.
+
 
 ## How do I get an insurance number?
 If you do not yet have an insurance number, your employer will apply for the insurance number for you. To do this, he needs your birth name, date of birth, place of birth, country of birth and gender information. The German Pension Insurance will then assign an insurance number for you and issue you with proof of insurance number [[source]](https://www.aok.de/pk/versichertenservice/sozialversicherungsausweis/).
