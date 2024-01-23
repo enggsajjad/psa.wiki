@@ -78,4 +78,6 @@
 
 [FAQs](FAQs)
 
+[Files](Files)
+
 [Contact](Contact)
