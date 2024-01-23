@@ -98,4 +98,6 @@ Karlsruhe is home to several universities and educational institutions, includin
 
 * [FAQs](FAQs)
 
+* [Files](Files)
+
 * [Contact](Contact)
