@@ -12,6 +12,7 @@ This pages describes different ways to get accomodations for vaious categories.
 2. [HaDiKo](https://www.hadiko.de): self-administered student dormitory, offers short and long term rooms with variety of options
 3. [Familienheim](https://familienheim-karlsruhe.de): a private student dormitory
 4. [INSTERBURG](https://www.insterburg.org): a private student dormitory
+5. [Hans-Wolfgang-Heidland-Haus](https://weechstrasse.de/bewerbung.html): a private student dormitory
 
 **Tips**
 1. Apply as soon as possible
