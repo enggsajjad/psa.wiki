@@ -2,7 +2,7 @@ How to perform Umrah from Germany:
 
 # How?
 * Please have a look at the following document prepared by M. Umar Karlsruhe.
-https://github.com/enggsajjad/psa/blob/main/src/UmeraProcessFromGermany.pdf
+https://github.com/enggsajjad/psa/blob/main/src/documents/UmeraProcessFromGermany.pdf
 
 # Umrah From Germany
 
