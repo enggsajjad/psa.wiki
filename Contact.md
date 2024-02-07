@@ -12,10 +12,12 @@ Pakistan Students Association (PSA) Karlsruhe
 > URL: https://www.facebook.com/groups/1402984833300904
 
 **Contact Persons:**
-1. Sajjad Hussain, 
-> abx@gmail.com, Cell: +49190190190, WhatsApp: +49190190190
-2. ABC
-3. XYZ
+1. Tajdar Haider:
+> Cell/WhatsApp: +4915215344965
+2. Abdur Rafay
+> Cell/WhatsApp: +491634259507
+3. PSA WhatsApp: 
+> Email: psa.ka.kit@gmail.com, Cell/WhatsApp: +4915225445007
 
 **Arman's Youtube Channel**
 1. For further details you subscribe to Arman's Youtube Channel, he is studying at KIT and often upload really nice informative videos about KIT/Karlsruhe/Germany. https://www.youtube.com/@thearman29
