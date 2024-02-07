@@ -2,6 +2,8 @@
 
 [PSA Representatives](PSA-Representatives)
 
+[PSA Constitution](Constitution)
+
 **Education**
 
 ***
