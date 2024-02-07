@@ -19,5 +19,14 @@ Pakistan Students Association (PSA) Karlsruhe
 3. PSA WhatsApp: 
 > Email: psa.ka.kit@gmail.com, Cell/WhatsApp: +4915225445007
 
+
+
+**Social Media Pages/Wikis**
+1. [LinkedIn](https://www.linkedin.com/company/psa-karlsruhe/?fbclid=IwAR1jTYAi5gSEb2FFF_nWgXtsVj2KwIv4FeAb1fTFnJH-CG1j0xAoABvgywA)
+2. [Github Wiki](https://github.com/enggsajjad/psa/wiki?fbclid=IwAR1s05Ls_WWMBP7P38QL_0oKC2vy2tyoe4tNbiHwBn5GA2ZaasiGoRnyhjU)
+3. [Youtube](https://www.youtube.com/@PSA-KA?fbclid=IwAR1s05Ls_WWMBP7P38QL_0oKC2vy2tyoe4tNbiHwBn5GA2ZaasiGoRnyhjU)
+4. [Facebook](https://www.facebook.com/groups/1402984833300904)
+
+
 **Arman's Youtube Channel**
 1. For further details you subscribe to Arman's Youtube Channel, he is studying at KIT and often upload really nice informative videos about KIT/Karlsruhe/Germany. https://www.youtube.com/@thearman29
