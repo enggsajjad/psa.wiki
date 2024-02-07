@@ -13,6 +13,7 @@ This pages describes different ways to get accomodations for vaious categories.
 3. [Familienheim](https://familienheim-karlsruhe.de): a private student dormitory
 4. [INSTERBURG](https://www.insterburg.org): a private student dormitory
 5. [Hans-Wolfgang-Heidland-Haus](https://weechstrasse.de/bewerbung.html): a private student dormitory
+6. [Protestant Student Residence Karlsruhe e.V.](https://www.ev-studentinnenwohnheim.de/bewerbung): a private student dormitory, only for females
 
 **Tips**
 1. Apply as soon as possible
