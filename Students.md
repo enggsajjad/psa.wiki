@@ -1,10 +1,10 @@
 This page describes different matters related to:
-* [Bachelor Students](Steps-to-Get-Admission-in-Bachelor)
-* [Master Students](Steps-to-Get-Admission-in-Masters)
-* [PhD Students](Steps-to-Get-Admission-in-PhD)
+* [Bachelor Students](#Steps-to-Get-Admission-in-Bachelor)
+* [Master Students](#Steps-to-Get-Admission-in-Masters)
+* [PhD Students](#Steps-to-Get-Admission-in-PhD)
 * [Student Jobs](#Student-Jobs)
-* [Student Accommodations](Student-Accomodations)
-* [Tuition Fees and Living Expenses](Tuition-Fees-and-Living-Expenses)
+* [Student Accommodations](#Student-Accomodations)
+* [Tuition Fees and Living Expenses](#Tuition-Fees-and-Living-Expenses)
 
 # Steps to Get Admission in Bachelor
 # Steps to Get Admission in Masters
