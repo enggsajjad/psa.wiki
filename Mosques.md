@@ -49,4 +49,13 @@ This page describes matters related to mosques and prayers.
 ## Friday Prayer
 Usually in the AKK Hall:  [Location](https://goo.gl/maps/28XSfWtW6LFVDUWF7)
 ## Prayer Room
-Usually in the KIT Central library 
+Usually in the KIT Central library.
+
+1. `As for other prayer rooms that the MSV organized: KIT main library UG (go through door opposite to bathroom on AKK side for men and on side of Studentenhaus for women) and in Audimax you can pray in Raum der Stille (this is a prayer room for all religions)-chat by a member`
+
+2. `Due to the efforts of @Imran, now we have a separate prayer room in building 50.40, floor UG, campus south.`
+`Zuhr, Asr and maghrib will be offered insha'Allah. . .`
+`Zuhr: 13:15`
+`Asr: 16:00`
+`Maghrib: 17:45 (Sunset). `
+`Though it's a small room but 6-8 people can be accommodated easily. -chat by a member`
