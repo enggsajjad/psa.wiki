@@ -41,7 +41,7 @@ Here are different examples, shared by various students.
 # Steps to Get Admission in Masters
 Here are different examples, shared by various students.
 
-## 2. Getting Admission in Master after Bachelor from Middle-East
+## 2. Getting Admission in Master after Bachelor from Pakistan
 
 ### Admission Timeline for Summer 2024:
 `1.	Application Opening:`
