@@ -1,7 +1,7 @@
 Here are the recommended doctors:
 
 ## General
-* Dr. med. Ingo C. Dulisch / Dr. med. Muhammad Bako
+* Dr. med. Ingo C. Dulisch / Praxis Muhammad Bako
 
   Address: Kaiserstraße 18, 76133 Karlsruhe
 
