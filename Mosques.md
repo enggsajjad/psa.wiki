@@ -41,6 +41,7 @@ This page describes matters related to mosques and prayers.
     Kaiserstraße 123,
     76133 Karlsruhe
     Tel: 012 345 678
+    https://mawaqit.net/de/m/assunnah-moschee-karlsruhe-76133-germany
     https://assunna-moschee.de
 
 ***
