@@ -43,3 +43,12 @@ Registration, Re-Registration and De-Registration appointment links are here: [A
 [Details](https://github.com/enggsajjad/psa/wiki/Mosques)
 
 
+# Barber/Friseur
+
+## Muhammad Maalik
+He is a Pakistani and can visit your home for the hair-cut. Give him a call and he will be there.
+* WhatsApp: +49-176-36146454
+`"Foji-cut is the cheapest." -- Conveyed by Moaz bhai`
+
+## Barber at Mosques
+Usually the Al-Sunnah and Aya-Sofia Masjid has a barber availability, and costs around 10€ as of 03.05.2024.
