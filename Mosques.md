@@ -31,6 +31,10 @@ This page describes matters related to mosques and prayers.
      Tel: 0721 62 36 901,
     https://ditib-karlsruhe.de
 
+**Summer Timings: 13:40 (Approx)**
+**Winter Timings: 13:25 (Approx)**
+
+
 ## Verein für Dialog und Völkerverständigung e.V. - Annur Moschee
     Pfannkuchstr. 7,
     76185 Karlsruhe,
@@ -43,12 +47,16 @@ This page describes matters related to mosques and prayers.
     Tel: 012 345 678
     https://mawaqit.net/de/m/assunnah-moschee-karlsruhe-76133-germany
     https://assunna-moschee.de
+**Time Update on** https://mawaqit.net/de/m/assunnah-moschee-karlsruhe-76133-germany
 
 ***
 
 # KIT Prayers
 ## Friday Prayer
 Usually in the AKK Hall:  [Location](https://goo.gl/maps/28XSfWtW6LFVDUWF7)
+
+**Summer/Winter Time: 13:30**
+
 ## Prayer Room
 Usually in the KIT Central library.
 
