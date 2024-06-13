@@ -1,4 +1,6 @@
 This page describes matters related to mosques and prayers.
+* [Mosques Address/Jummah](https://github.com/enggsajjad/psa/wiki/Mosques#different-mosques)
+* [Eid Prayer Timings](https://github.com/enggsajjad/psa/wiki/Mosques#Eid-Prayer-Timings)
 
 # Different Mosques
 ## Deutschsprachiger Muslimkreis Karlsruhe e.V.
@@ -41,12 +43,17 @@ This page describes matters related to mosques and prayers.
     Tel: 0721 67 86 85,
     https://www.annur.de/wp/de/home-page/
 
+**Summer Timings: 13:30 (Approx)**
+**Winter Timings: 13:05 (Approx)**
+
+
 ## Assunna Moschee
     Kaiserstraße 123,
     76133 Karlsruhe
     Tel: 012 345 678
     https://mawaqit.net/de/m/assunnah-moschee-karlsruhe-76133-germany
     https://assunna-moschee.de
+
 **Time Update on** https://mawaqit.net/de/m/assunnah-moschee-karlsruhe-76133-germany
 
 ***
@@ -68,3 +75,115 @@ Usually in the KIT Central library.
 `Asr: 16:00`
 `Maghrib: 17:45 (Sunset). `
 `Though it's a small room but 6-8 people can be accommodated easily. -chat by a member`
+
+
+# Eid Prayer Timings
+## Eid-ul-Uzaha - 2024
+
+**EID-ul-Fitr Prayer Timings**
+
+**16.06.2024 Sun**
+
+
+  `DITIB Zentralmoschee`
+     `Käppelestr. 3`
+     `Namaz: 6:00`
+
+  `Annur Moschee`
+    `Pfannkuchstr. 7`
+    `Namaz1: 6:30`
+    `Namaz2: 8:00`
+    `Namaz3: 10:00`
+	
+  `Assunnah Moschee`
+    `Kaiserstrasse. 123`
+    `Namaz: 8:00`
+	
+	
+  `Bosniakisch-Deutsche Gemeinde Karlsruhe e.V.`
+    `Pfalzbahnstraße 4`
+    `Namaz: 6:00`
+
+  `Durlach Fatih Camii`
+    `Dieselstr. 10`
+    `Namaz: 06:05`
+
+  `Hagia Sophia Moschee`
+     `Hirschstr. 25 a`
+     `Namaz: 6:30`
+
+
+`Let me know if there is any error.`
+
+
+## Eid-ul-Fitr - 2024
+
+**EID-ul-Fitr Prayer Timings**
+
+**10.04.2024 WED**
+
+
+  `DITIB Zentralmoschee`
+     `Käppelestr. 3`
+     `Namaz: 7:30`
+
+  `Annur Moschee`
+    `Pfannkuchstr. 7`
+    `Namaz1: 7:30`
+    `Namaz2: 9:00`
+    `Namaz3: 10:30`
+	
+  `Assunnah Moschee`
+    `Kaiserstrasse. 123`
+    `Namaz: 8:30`
+	
+	
+  `Bosniakisch-Deutsche Gemeinde Karlsruhe e.V.`
+    `Pfalzbahnstraße 4`
+    `Namaz: 7:25`
+
+  `Durlach Fatih Camii`
+    `Dieselstr. 10`
+    `Namaz: 7:15`
+
+  `Hagia Sophia Moschee`
+     `Hirschstr. 25 a`
+     `Namaz: 7:30`
+
+
+`Let me know if there is any error.`
+
+
+
+## Eid-ul-Uzaha - 2023
+**EID-ul-Azaha Prayer Timings**
+
+**28.06.2023 WED**
+
+
+  `DITIB Zentralmoschee`
+     `Käppelestr. 3`
+     `Namaz: 6:07`
+
+  `Annur Moschee`
+    `Pfannkuchstr. 7`
+    `Namaz1: 6:30`
+    `Namaz2: 8:30`
+	
+  `Assunnah Moschee`
+    `Kaiserstrasse. 123`
+    `Namaz: 7:30`
+	
+	
+  `Bosniakisch-Deutsche Gemeinde Karlsruhe e.V.`
+    `Pfalzbahnstraße 4`
+    `Namaz: 6:00`
+
+  `Durlach Fatih Camii`
+    `Dieselstr. 10`
+    `Namaz: 6:07`
+
+  `Hagia Sophia Moschee`
+     `Hirschstr. 25 a`
+     `Namaz: 6:00`
+
