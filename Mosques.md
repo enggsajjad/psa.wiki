@@ -1,6 +1,7 @@
 This page describes matters related to mosques and prayers.
 * [Mosques Address/Jummah](https://github.com/enggsajjad/psa/wiki/Mosques#different-mosques)
 * [Eid Prayer Timings](https://github.com/enggsajjad/psa/wiki/Mosques#Eid-Prayer-Timings)
+* [KIT Prayers](https://github.com/enggsajjad/psa/wiki/Mosques##kit-prayers)
 
 # Different Mosques
 ## Deutschsprachiger Muslimkreis Karlsruhe e.V.
