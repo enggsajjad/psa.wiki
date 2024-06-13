@@ -80,7 +80,7 @@ Usually in the KIT Central library.
 # Eid Prayer Timings
 ## Eid-ul-Uzaha - 2024
 
-**EID-ul-Fitr Prayer Timings**
+**EID-ul-Uzaha Prayer Timings**
 
 **16.06.2024 Sun**
 
