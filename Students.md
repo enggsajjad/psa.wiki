@@ -39,8 +39,8 @@ Here are different examples, shared by various students.
 `Step 12: Wait for the appointment  date. Check one day before that all the documents necessary for the visa are present( including official documents like passport if needed)`
 
 ## 2. Getting Admission in Bachelor after FSc. ( A Conversation)
-* [Question](https://github.com/enggsajjad/psa/blob/main/src/documents/WhatsApp&#32;20240521&#32;18.43.44&#32;Bachelor&#32;Admission&#32;Zain&#32;and&#32;Sajjad.wav)
-* [Answer, Thanks to Zain](https://github.com/enggsajjad/psa/blob/main/src/documents/WhatsApp&#32;20240521&#32;18.43.45&#32;Bachelor&#32;Admission&#32;Zain&#32;and&#32;Sajjad.mp3)
+* [Question](https://github.com/enggsajjad/psa/blob/main/src/documents/WhatsApp&#32;20240521&#32;18.43.44&#32;Bachelor&#32;Admission&#32;Zain&#32;and&#32;Sajjad.mov)
+* [Answer, Thanks to Zain](https://github.com/enggsajjad/psa/blob/main/src/documents/WhatsApp&#32;20240521&#32;18.43.45&#32;Bachelor&#32;Admission&#32;Zain&#32;and&#32;Sajjad.mov)
 
 # Steps to Get Admission in Masters
 Here are different examples, shared by various students.
