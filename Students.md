@@ -1,10 +1,61 @@
 This page describes different matters related to:
+* [General Steps](#General-Steps)
+* [Steps to Get Admission in Bachelor](#Steps-to-Get-Admission-in-Bachelor)
+* [Steps to Get Admission in Masters](#Steps-to-Get-Admission-in-Masters)
 * [Bachelor Students](#Steps-to-Get-Admission-in-Bachelor)
 * [Master Students](#Steps-to-Get-Admission-in-Masters)
 * [PhD Students](#Steps-to-Get-Admission-in-PhD)
 * [Student Jobs](#Student-Jobs)
 * [Student Accommodations](#Student-Accomodations)
 * [Tuition Fees and Living Expenses](#Tuition-Fees-and-Living-Expenses)
+
+
+# General Steps
+1. Edibility
+* After FSC/DAE: You can apply for Bachelor if you do 2 semesters in Pakistani Universities or apply for studienkolleg.
+* After BSC: Can directly apply for Bachelor
+* After 16yr/18yr Education: You can apply for Masters
+2. Shortlist universities
+* DAAD Website Search
+3. Meet Language Requirements
+* IELTS, TOEFL. Check universities websites
+4. Documents preparation
+* Educational Degrees (Attestation required at Embassy)
+* IELTS
+* PASSPORT+CV
+* Recommendation/Motivation Letter
+* Any Certifications, Internships,
+* ECTS Requirements
+5. Apply at the Universities
+* Three ways, check universities websites
+> 5.1. Apply at Universities portals
+> 5.2. Apply through UniAssist
+> 5.3. Apply through VPD
+6. Admission Letter
+* If you got multiple letter, chose one depending upon location, job situation, interest of course, and university ranking or no tuition fee.
+* Request for Enrolment at the University
+7. Appointment at the Embassy
+* This step can be done at any time. but you need a admission letter at the time of the appointment. Check waiting time at the concerned embassy websites
+8. Complete Visa Requirements
+* Admission Letter
+* Block Account (Should be opened before appointment)
+9. Interview
+* Why Germany? Why this Subject or University? Future Plans? Will you come back? etc
+10. You can see the link below:
+* [Eight Steps to Germany](https://www.daad.pk/en/study-research-in-germany/eight-steps-to-germany/)
+
+## Benefits To Study in Germany:
+1. Free Education (No Tuition Fee)
+2. Easy Settlement:
+* PR after 2 years of Masters
+* Nationality after 5 years legal stay
+3. Peaceful/Welfare Friendly Country
+4. Easy Students Jobs: Can earn up to 1000-1500€ per month as students are allowed to work 90hr per month.
+A normal expense for the students is 400-600€ per month.
+5. Quality of Life is better. 
+
+
+
 
 # Steps to Get Admission in Bachelor
 Here are different examples, shared by various students.
@@ -45,7 +96,7 @@ Here are different examples, shared by various students.
 # Steps to Get Admission in Masters
 Here are different examples, shared by various students.
 
-## 2. Getting Admission in Master after Bachelor from Pakistan
+## 3. Getting Admission in Master after Bachelor from Pakistan
 
 ### Admission Timeline for Summer 2024:
 `1.	Application Opening:`
