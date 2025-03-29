@@ -79,6 +79,45 @@ Usually in the KIT Central library.
 
 
 # Eid Prayer Timings
+
+## Eid-ul-Fitar - 2025
+
+**EID-ul-Fitar Prayer Timings**
+
+**30.03.2025 Sun**
+
+
+  `DITIB Zentralmoschee`
+     `Käppelestr. 3`
+     `Namaz: 7:45`
+
+  `Annur Moschee`
+    `Pfannkuchstr. 7`
+    `Namaz1: 8:00`
+    `Namaz2: 9:30`
+    `Namaz3: 11:00`
+	
+  `Assunnah Moschee`
+    `Kaiserstrasse. 123`
+    `Namaz: 8:30`
+	
+	
+  `Bosniakisch-Deutsche Gemeinde Karlsruhe e.V.`
+    `Pfalzbahnstraße 4`
+    `Namaz: 7:45`
+
+  `Durlach Fatih Camii`
+    `Dieselstr. 10`
+    `Namaz: 7:45`
+
+  `Hagia Sophia Moschee`
+     `Hirschstr. 25 a`
+     `Namaz: 7:45`
+
+
+`Let me know if there is any error.`
+
+
 ## Eid-ul-Uzaha - 2024
 
 **EID-ul-Uzaha Prayer Timings**
