@@ -5,6 +5,12 @@
 ![announcement_new](https://github.com/enggsajjad/psa/blob/main/src/pics/announcement_new.jpg)
 
 
+
+
+# PSA Representatives 2025-26 [(Details...)](PSA-Representatives)
+![PSA-KA-2025-26](https://github.com/enggsajjad/psa/blob/main/src/pics/PSARep2025-26.jpg)
+
+
 # PSA Representatives 2023-24 [(Details...)](PSA-Representatives)
 ![PSA-KA Logo](https://github.com/enggsajjad/psa/blob/main/src/pics/PSARep2023-24.jpg)
 
