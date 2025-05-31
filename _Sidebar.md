@@ -48,6 +48,8 @@
 
 [Umrah Guide](Umrah-Guide)
 
+[Bicycle Repairs](Bicycle-Repairs)
+
 **Jobs**
 
 ***
