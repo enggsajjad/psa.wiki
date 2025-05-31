@@ -79,6 +79,7 @@ Karlsruhe is home to several universities and educational institutions, includin
 * [Driving License](Driving-License)
 * [Games/Sport](Sport)
 * [Translation](Translation)
+* [Bicycle Repairs](Bicycle-Repairs)
 
 **Jobs**
 
