@@ -80,8 +80,12 @@ Usually in the KIT Central library.
 
 # Eid Prayer Timings
 
+## Eid-ul-Zuha- 2025
+![EidZuha2025](https://github.com/enggsajjad/psa/blob/main/src/pics/EidZuha2025.jpg )
+
 ## Eid-ul-Fitar - 2025
 ![EidFitar2025](https://github.com/enggsajjad/psa/blob/main/src/pics/EidFitar2025.jpg )
+
 **EID-ul-Fitar Prayer Timings**
 
 **30.03.2025 Sun**
