@@ -9,7 +9,7 @@ Step taken to get a Führerschein (Driving License):
 ## 1.3. TüV Theory Exam 
 1. Visited few driving schools (Fahrschule), and chose one that can also communicate in English
 2. Chose one of the divining schools that seems helpful & friendly instead of commercial
-3. Registered with Fahrschule on 
+3. Registered with Fahrschule on 25.04.2025
 4. Stadt Führerscheinstelle Registration on 15.05.2025
 5. Registration Confirmation on 12.06.2025
 6. Did not get Theory Question App. 
