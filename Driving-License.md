@@ -25,3 +25,64 @@ Step taken to get a Führerschein (Driving License):
 2. Practical Exam was carried around 35-40min. For the first 5min the examiner asked some technical questions. Then he instructed how the exam will be carried out. Initial 20min was inside city mostly observing the traffic observation & spotting, turning, parking, emergency braking, turning on the right corner, and u-turning. Then he took me to the LandStraße and autobahn to mainly observe the entering and exiting the highways. I made few mistakes, but the Examiner was kind enough to pass me.
 3. Personal Tips to make perfect parking's see [Parking-Tips](https://github.com/enggsajjad/psa/blob/main/src/documents/Parking.pdf).
 4. There are atleast 3 out of 5 practical tasks, examiner will check in the practical exam, see [Degener Führerschein Booklet](https://github.com/enggsajjad/psa/blob/main/src/documents/Führerscheinbooklet.pdf).
+
+## 1.5. Some Questions that might be asked in the Practical Exam 
+Q1. Können sie bitte Warnblinker anshalten/an machen. (Hazard Lights)=>Button with Red Warning Sign
+Funktioniert
+
+Q2. Können sie bitte Fernlicht anshalten/an machen. (High Beam=Blue light with lef-side lines)
+
+Q3. Können sie bitte Abblendlicht anshalten/an machen. (Low Beam=Green light with lef-side lines)
+
+Q4. Können sie bitte Nebelscheinwerfer anshalten/an machen. (Fog Lights=Green/Orangae light with front/back lines with cutting line)
+
+Q5. Können sie bitte Standlicht anshalten/an machen. (Parking Lights=Green Symbol on both side lines)
+
+Q6. Was muss mindestens Reifenprofil sein?. 1.6mm
+
+Q7. Wo genau kann man Scheibenwasser auffüllen? (Cover with Windsheild Symbol)
+
+Q8. Wie überprüft man Motoröl level? With Yellow Stick
+
+Q9. Was muss man am Reifen überprüfen? Reiden muss nicht beschädigt sein, Reifen Druck, Reifenprofil 1.6mm
+
+Q10. Bitten überprüfen Sie Bremslicht? 
+
+Q11. Wie kann man motorhaube öffnen? button with a car motorhaube and lever
+
+Q12. Können sie überprüfen Sie kennzeichen licht? Two lights at the license plates
+
+Q13. Können sie überprüfen Sie Scheibenwicher? Button on the steer right
+
+### 1.5.1. Lights
+
+1. How to turn these lights on/off?
+2. How they are indicated on the dash-board?
+
+   a. Atomatischer Scheinwerfer = Automatic Headlights
+
+   b. Abblendlicht= Dim lights/Dipped Headlights
+
+   c. Standlicht= Side light/Parking lights
+
+   d. Fernlicht=high beam
+
+   e. Nebellicht=Fog lights
+
+   f. Warnzeichen= Hazard Warning Sign
+
+### 1.5.2. Reifen
+Was muss du in den Reifen beacten?
+
+1. Reifen Druck
+2. Reifen Profil 1.6mm
+3. Reifen nicht beschädigt
+4. Tyre Age
+5. The manufacture marks/year
+6. The nomenclature
+7. Summer/Winter Tyre
+
+### 1.5.3. Öl/Oil
+1. How to check the motor oil?
+2. What can be seen under the car bonet?
+3. How to check the wipers water?
