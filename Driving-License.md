@@ -100,13 +100,15 @@ Was muss du in den Reifen beacten?
 
 
 ## 1.6. School Change
-1. School Change Change Basic Fee 100,- Euro
+This info is dated Oct-2025.
+
+1. School Change Basic Fee 100,- Euro
 2. Change is carried at Führerscheinstelle.
 3. You have to take your record/results from old school to Führerscheinstelle and to new driving school.
 4. If your 1 year is expired after the Theorieprüfung then:
-5. Führerscheinstelle new Application ca. 45,- Euro, 
-6. Fee TÜV Theorieprüfung ca. 25,- Euro 
-7. Fee for Fahrschule Theorieprüfung ca. 80,- Euro
+> 5. Führerscheinstelle new Application ca. 45,- Euro, 
+> 6. Fee TÜV Theorieprüfung ca. 25,- Euro 
+> 7. Fee for Fahrschule Theorieprüfung ca. 80,- Euro
 
 Remember:
 
