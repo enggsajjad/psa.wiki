@@ -1,4 +1,14 @@
 This page explains some personal experiences of getting German Driving License.
+* [1. Person-1](#-1.-Person--1)
+* [1.1. First Aid Course with MAUS](##-1.1.-First-Aid-Course-with-MAUS) 
+* [1.2. Free Eye Test with Apollo-Optik](##-1.2.-Free-Eye-Test-with-Apollo--Optik) 
+* [1.3. TüV Theory Exam](##-1.3.-TüV-Theory-Exam) 
+* [1.4. TüV Practical Exam](##-1.4.-TüV-Practical-Exam)
+* [1.5. Some Questions that might be asked in the Practical Exam](##-1.5.-Some-Questions-that-might-be-asked-in-the-Practical-Exam) 
+* [1.5.1. Lights](###-1.5.1.-Lights)
+* [1.5.2. Reifen](###-1.5.2.-Reifen)
+* [1.5.3. Bonet/Oil](###-1.5.3.-Bonet/Oil)
+* [1.6. School Change](##-1.6.-School-Change)
 
 # 1. Person-1
 Step taken to get a Führerschein (Driving License):
@@ -82,7 +92,23 @@ Was muss du in den Reifen beacten?
 6. The nomenclature
 7. Summer/Winter Tyre
 
-### 1.5.3. Öl/Oil
+### 1.5.3. Bonet/Oil
 1. How to check the motor oil?
 2. What can be seen under the car bonet?
 3. How to check the wipers water?
+
+
+## 1.6. School Change
+1. School Change Change Basic Fee 100,- Euro
+2. Change is carried at Führerscheinstelle.
+3. You have to take your record/results from old school to Führerscheinstelle and to new driving school.
+4. If your 1 year is expired after the Theorieprüfung then:
+5. Führerscheinstelle new Application ca. 45,- Euro, 
+6. Fee TÜV Theorieprüfung ca. 25,- Euro 
+7. Fee for Fahrschule Theorieprüfung ca. 80,- Euro
+
+Remember:
+
+1. The theory test remains valid only for 1 year.
+2. But the theory classes/lessons are valid for 2 years i.e., after 1 year you don't need to appear/pay in the theory classes again.
+Grundbetrag bei Wechsel: 100,- Euro
