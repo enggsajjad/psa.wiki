@@ -1,6 +1,6 @@
 This page explains some personal experiences of getting German Driving License.
 
-* [1. Person-1](#1Person-1)
+* [1. Person-1](#1-Person-1)
 * [1.1. First Aid Course with MAUS](#11-First-Aid-Course-with-MAUS) 
 * [1.2. Free Eye Test with Apollo-Optik](#12-Free-Eye-Test-with-Apollo-Optik) 
 * [1.3. TüV Theory Exam](#13-TüV-Theory-Exam) 
