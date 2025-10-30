@@ -1,14 +1,15 @@
 This page explains some personal experiences of getting German Driving License.
-* [1. Person-1](#-1.-Person--1)
-* [1.1. First Aid Course with MAUS](##-1.1.-First-Aid-Course-with-MAUS) 
-* [1.2. Free Eye Test with Apollo-Optik](##-1.2.-Free-Eye-Test-with-Apollo--Optik) 
-* [1.3. TüV Theory Exam](##-1.3.-TüV-Theory-Exam) 
-* [1.4. TüV Practical Exam](##-1.4.-TüV-Practical-Exam)
-* [1.5. Some Questions that might be asked in the Practical Exam](##-1.5.-Some-Questions-that-might-be-asked-in-the-Practical-Exam) 
-* [1.5.1. Lights](###-1.5.1.-Lights)
-* [1.5.2. Reifen](###-1.5.2.-Reifen)
-* [1.5.3. Bonet/Oil](###-1.5.3.-Bonet/Oil)
-* [1.6. School Change](##-1.6.-School-Change)
+
+* [1. Person-1](#1Person-1)
+* [1.1. First Aid Course with MAUS](#11-First-Aid-Course-with-MAUS) 
+* [1.2. Free Eye Test with Apollo-Optik](#12-Free-Eye-Test-with-Apollo-Optik) 
+* [1.3. TüV Theory Exam](#13-TüV-Theory-Exam) 
+* [1.4. TüV Practical Exam](#14-TüV-Practical-Exam)
+* [1.5. Some Questions that might be asked in the Practical Exam](#15-Some-Questions-that-might-be-asked-in-the-Practical-Exam) 
+* [1.5.1. Lights](#151-Lights)
+* [1.5.2. Reifen](#152-Reifen)
+* [1.5.3. Bonet/Oil](#153-BonetOil)
+* [1.6. School Change](#16-School-Change)
 
 # 1. Person-1
 Step taken to get a Führerschein (Driving License):
