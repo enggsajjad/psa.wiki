@@ -115,3 +115,4 @@ Remember:
 1. The theory test remains valid only for 1 year.
 2. But the theory classes/lessons are valid for 2 years i.e., after 1 year you don't need to appear/pay in the theory classes again.
 Grundbetrag bei Wechsel: 100,- Euro
+3. Ausbildungsbescheinigung or transfer confirmation is needed for the new school and Führerscheinstelle.  If Old Fahrschule uncooperative then Contact Führerscheinstelle — they can handle file reassignment directly.
