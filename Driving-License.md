@@ -9,7 +9,8 @@ This page explains some personal experiences of getting German Driving License.
 * [1.5.1. Lights](#151-Lights)
 * [1.5.2. Reifen](#152-Reifen)
 * [1.5.3. Bonet/Oil](#153-BonetOil)
-* [1.6. School Change](#16-School-Change)
+* [1.6. HandwrittenTips](#16-Handwritten-Tips)
+* [1.7. School Change](#17-School-Change)
 
 # 1. Person-1
 Step taken to get a Führerschein (Driving License):
@@ -98,8 +99,10 @@ Was muss du in den Reifen beacten?
 2. What can be seen under the car bonet?
 3. How to check the wipers water?
 
+## 1.6. Handwritten-Tips
+1. See [Personal FührerscheinTips](https://github.com/enggsajjad/psa/blob/main/src/documents/PersonalFührerscheinTips.pdf).
 
-## 1.6. School Change
+## 1.7. School Change
 This info is dated Oct-2025.
 
 1. School Change Basic Fee 100,- Euro
