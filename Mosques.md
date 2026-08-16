@@ -32,8 +32,18 @@ This page describes matters related to mosques and prayers.
      Käppelestr. 3,
      76131 Karlsruhe,
      Tel: 0721 62 36 901,
-    https://ditib-karlsruhe.de
+     https://ditib-karlsruhe.de
 
+## Karlsruhe Türk Kültür Merkezi
+     Rankestraße 6, 
+     76137 Karlsruhe-Südstadt
+     Tel: 0721 387768
+     https://www.facebook.com/karlsruhetkm/
+
+## Al Salam Mochee
+     Schneidemühler Str. 23h, 
+     76139 Karlsruhe
+     
 **Summer Timings: 13:40 (Approx)**
 **Winter Timings: 13:25 (Approx)**
 
